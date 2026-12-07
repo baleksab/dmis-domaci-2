@@ -1,0 +1,62 @@
+Test konkurentnosti, indeks 395/2026, 2026-11-29T15:54:31.221623900
+Servis: http://localhost:8080, oznaka: deo1-pesimisticko
+Vozilo 5, termin 2027-01-10 - 2027-01-12, zahteva: 50
+korisnik395_deo1-pesimisticko_1 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_2 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_3 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_4 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_5 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_6 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_7 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_8 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_9 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_10 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_11 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_12 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_13 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_14 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_15 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_16 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_17 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_18 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_19 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_20 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_21 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_22 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_23 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_24 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_25 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_26 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_27 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_28 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_29 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_30 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_31 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_32 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_33 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_34 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_35 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_36 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_37 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_38 -> 201 rezervacija 26
+korisnik395_deo1-pesimisticko_39 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_40 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_41 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_42 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_43 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_44 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_45 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_46 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_47 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_48 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_49 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-pesimisticko_50 -> 409 Vozilo 5 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+U bazi: rezervacija 26, korisnik korisnik395_deo1-pesimisticko_38
+----------------------------------------
+Oznaka: deo1-pesimisticko
+Uspesnih (201): 1
+Odbijenih (409): 49
+Ostalih: 0
+Trajanje: 237 ms
+Aktivnih rezervacija u terminu (baza): 1
+ISPRAVNO: najvise jedna rezervacija

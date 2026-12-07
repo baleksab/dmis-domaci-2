@@ -1,0 +1,81 @@
+Test konkurentnosti, indeks 395/2026, 2026-11-29T15:54:26.534702100
+Servis: http://localhost:8080, oznaka: deo1-bez-zastite
+Vozilo 4, termin 2027-01-10 - 2027-01-12, zahteva: 50
+korisnik395_deo1-bez-zastite_1 -> 201 rezervacija 8
+korisnik395_deo1-bez-zastite_2 -> 201 rezervacija 23
+korisnik395_deo1-bez-zastite_3 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_4 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_5 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_6 -> 201 rezervacija 21
+korisnik395_deo1-bez-zastite_7 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_8 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_9 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_10 -> 201 rezervacija 20
+korisnik395_deo1-bez-zastite_11 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_12 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_13 -> 201 rezervacija 10
+korisnik395_deo1-bez-zastite_14 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_15 -> 201 rezervacija 17
+korisnik395_deo1-bez-zastite_16 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_17 -> 201 rezervacija 14
+korisnik395_deo1-bez-zastite_18 -> 201 rezervacija 25
+korisnik395_deo1-bez-zastite_19 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_20 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_21 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_22 -> 201 rezervacija 7
+korisnik395_deo1-bez-zastite_23 -> 201 rezervacija 6
+korisnik395_deo1-bez-zastite_24 -> 201 rezervacija 13
+korisnik395_deo1-bez-zastite_25 -> 201 rezervacija 16
+korisnik395_deo1-bez-zastite_26 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_27 -> 201 rezervacija 19
+korisnik395_deo1-bez-zastite_28 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_29 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_30 -> 201 rezervacija 24
+korisnik395_deo1-bez-zastite_31 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_32 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_33 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_34 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_35 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_36 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_37 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_38 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_39 -> 201 rezervacija 18
+korisnik395_deo1-bez-zastite_40 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_41 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_42 -> 201 rezervacija 12
+korisnik395_deo1-bez-zastite_43 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_44 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_45 -> 201 rezervacija 15
+korisnik395_deo1-bez-zastite_46 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_47 -> 201 rezervacija 11
+korisnik395_deo1-bez-zastite_48 -> 201 rezervacija 22
+korisnik395_deo1-bez-zastite_49 -> 409 Vozilo 4 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-bez-zastite_50 -> 201 rezervacija 9
+U bazi: rezervacija 6, korisnik korisnik395_deo1-bez-zastite_23
+U bazi: rezervacija 7, korisnik korisnik395_deo1-bez-zastite_22
+U bazi: rezervacija 8, korisnik korisnik395_deo1-bez-zastite_1
+U bazi: rezervacija 9, korisnik korisnik395_deo1-bez-zastite_50
+U bazi: rezervacija 10, korisnik korisnik395_deo1-bez-zastite_13
+U bazi: rezervacija 11, korisnik korisnik395_deo1-bez-zastite_47
+U bazi: rezervacija 12, korisnik korisnik395_deo1-bez-zastite_42
+U bazi: rezervacija 13, korisnik korisnik395_deo1-bez-zastite_24
+U bazi: rezervacija 14, korisnik korisnik395_deo1-bez-zastite_17
+U bazi: rezervacija 15, korisnik korisnik395_deo1-bez-zastite_45
+U bazi: rezervacija 16, korisnik korisnik395_deo1-bez-zastite_25
+U bazi: rezervacija 17, korisnik korisnik395_deo1-bez-zastite_15
+U bazi: rezervacija 18, korisnik korisnik395_deo1-bez-zastite_39
+U bazi: rezervacija 19, korisnik korisnik395_deo1-bez-zastite_27
+U bazi: rezervacija 20, korisnik korisnik395_deo1-bez-zastite_10
+U bazi: rezervacija 21, korisnik korisnik395_deo1-bez-zastite_6
+U bazi: rezervacija 22, korisnik korisnik395_deo1-bez-zastite_48
+U bazi: rezervacija 23, korisnik korisnik395_deo1-bez-zastite_2
+U bazi: rezervacija 24, korisnik korisnik395_deo1-bez-zastite_30
+U bazi: rezervacija 25, korisnik korisnik395_deo1-bez-zastite_18
+----------------------------------------
+Oznaka: deo1-bez-zastite
+Uspesnih (201): 20
+Odbijenih (409): 30
+Ostalih: 0
+Trajanje: 222 ms
+Aktivnih rezervacija u terminu (baza): 20
+GRESKA: dvostruka rezervacija istog vozila!

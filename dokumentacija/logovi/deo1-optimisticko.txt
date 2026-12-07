@@ -1,0 +1,62 @@
+Test konkurentnosti, indeks 395/2026, 2026-11-29T15:54:35.898255500
+Servis: http://localhost:8080, oznaka: deo1-optimisticko
+Vozilo 6, termin 2027-01-10 - 2027-01-12, zahteva: 50
+korisnik395_deo1-optimisticko_1 -> 201 rezervacija 27
+korisnik395_deo1-optimisticko_2 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_3 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_4 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_5 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_6 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_7 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_8 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_9 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_10 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_11 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_12 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_13 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_14 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_15 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_16 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_17 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_18 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_19 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_20 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_21 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_22 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_23 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_24 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_25 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_26 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_27 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_28 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_29 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_30 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_31 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_32 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_33 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_34 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_35 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_36 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_37 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_38 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_39 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_40 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_41 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_42 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_43 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_44 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_45 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_46 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_47 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_48 -> 409 Vozilo 6 je vec rezervisano u terminu 2027-01-10 - 2027-01-12
+korisnik395_deo1-optimisticko_49 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+korisnik395_deo1-optimisticko_50 -> 409 Vozilo 6 je u medjuvremenu izmenjeno, pokusajte ponovo
+U bazi: rezervacija 27, korisnik korisnik395_deo1-optimisticko_1
+----------------------------------------
+Oznaka: deo1-optimisticko
+Uspesnih (201): 1
+Odbijenih (409): 49
+Ostalih: 0
+Trajanje: 178 ms
+Aktivnih rezervacija u terminu (baza): 1
+ISPRAVNO: najvise jedna rezervacija

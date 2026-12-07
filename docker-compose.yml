@@ -1,0 +1,23 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: vozni-park-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root395
+      MYSQL_DATABASE: vozni_park
+      MYSQL_USER: voznipark
+      MYSQL_PASSWORD: voznipark395
+      TZ: Europe/Belgrade
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./baza:/docker-entrypoint-initdb.d:ro
+      - mysql-podaci:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-proot395"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  mysql-podaci:

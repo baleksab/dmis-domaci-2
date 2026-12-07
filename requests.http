@@ -1,0 +1,151 @@
+@host = http://localhost:8080
+
+### Lista vozila, filter po statusu i kategoriji
+GET {{host}}/api/vozila?page=0&size=5&status=DOSTUPNO&kategorija=SUV
+
+### Jedno vozilo
+GET {{host}}/api/vozila/1
+
+### Vozilo ne postoji (404)
+GET {{host}}/api/vozila/999
+
+### Neispravan filter (400)
+GET {{host}}/api/vozila?status=NEPOSTOJECI
+
+### Novo vozilo (201)
+POST {{host}}/api/vozila
+Content-Type: application/json
+
+{
+  "registracija": "BG-395-11",
+  "marka": "Opel",
+  "model": "Astra 395",
+  "kategorija": "SREDNJE",
+  "godinaProizvodnje": 2024,
+  "kilometraza": 1000,
+  "dnevnaCena": 4200.00
+}
+
+### Ista registracija (409)
+POST {{host}}/api/vozila
+Content-Type: application/json
+
+{
+  "registracija": "BG-395-11",
+  "marka": "Opel",
+  "model": "Astra 395",
+  "kategorija": "SREDNJE",
+  "godinaProizvodnje": 2024,
+  "kilometraza": 1000,
+  "dnevnaCena": 4200.00
+}
+
+### Neispravno vozilo (400)
+POST {{host}}/api/vozila
+Content-Type: application/json
+
+{
+  "registracija": "BG-395-12",
+  "kategorija": "SUV"
+}
+
+### Izmena vozila
+PUT {{host}}/api/vozila/11
+Content-Type: application/json
+
+{
+  "registracija": "BG-395-11",
+  "marka": "Opel",
+  "model": "Astra 395 GTC",
+  "kategorija": "SREDNJE",
+  "status": "DOSTUPNO",
+  "godinaProizvodnje": 2024,
+  "dnevnaCena": 4300.00
+}
+
+### Brisanje vozila (204)
+DELETE {{host}}/api/vozila/11
+
+### Brisanje vozila sa rezervacijama (409)
+DELETE {{host}}/api/vozila/1
+
+### Lista rezervacija
+GET {{host}}/api/rezervacije?page=0&size=10&status=AKTIVNA
+
+### Rezervacija vozila (201)
+POST {{host}}/api/rezervacije
+Content-Type: application/json
+
+{
+  "voziloId": 3,
+  "korisnik": "korisnik395_3",
+  "datumOd": "2027-02-01",
+  "datumDo": "2027-02-04"
+}
+
+### Preklapanje termina (409)
+POST {{host}}/api/rezervacije
+Content-Type: application/json
+
+{
+  "voziloId": 3,
+  "korisnik": "korisnik395_4",
+  "datumOd": "2027-02-03",
+  "datumDo": "2027-02-05"
+}
+
+### Termin duzi od 4 dana (400)
+POST {{host}}/api/rezervacije
+Content-Type: application/json
+
+{
+  "voziloId": 5,
+  "korisnik": "korisnik395_4",
+  "datumOd": "2027-02-01",
+  "datumDo": "2027-02-08"
+}
+
+### Korisnik vec ima 2 aktivne rezervacije (409)
+POST {{host}}/api/rezervacije
+Content-Type: application/json
+
+{
+  "voziloId": 7,
+  "korisnik": "korisnik395_1",
+  "datumOd": "2027-03-01",
+  "datumDo": "2027-03-02"
+}
+
+### Vozilo na servisu (409)
+POST {{host}}/api/rezervacije
+Content-Type: application/json
+
+{
+  "voziloId": 8,
+  "korisnik": "korisnik395_5",
+  "datumOd": "2027-03-01",
+  "datumDo": "2027-03-02"
+}
+
+### Jedna rezervacija
+GET {{host}}/api/rezervacije/2
+
+### Otkazivanje rezervacije
+POST {{host}}/api/rezervacije/2/otkazivanje
+
+### Ponovno otkazivanje (409)
+POST {{host}}/api/rezervacije/2/otkazivanje
+
+### Vracanje vozila, prelazi prag od 10000 km i vozilo ide na servis
+POST {{host}}/api/rezervacije/1/vracanje
+Content-Type: application/json
+
+{
+  "kilometraza": 60100
+}
+
+### Servisi vozila
+GET {{host}}/api/vozila/10/servisi
+
+### Zavrsetak servisa
+POST {{host}}/api/vozila/10/servis/zavrsetak
